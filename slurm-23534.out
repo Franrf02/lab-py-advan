@@ -1,0 +1,90 @@
+Intel(R) Parallel Studio XE 2020 Update 2 for Linux*
+Copyright 2009-2020 Intel Corporation.
+==========================================================
+       VALUE = 10^8 | CORES = 1
+==========================================================
+=== Ejecutando reducción de floats | value = 100,000,000 | núcleos = 1 ===
+
+Time taken by reduction operation using a function: 17.4 s ± 144 ms per loop (mean ± std. dev. of 2 runs, 1 loop each)
+And the result of the sum of numbers in the range [0, value) is: 50001084.0715562
+
+Time taken by reduction operation using numpy.sum(): 64.1 ms ± 2.8 μs per loop (mean ± std. dev. of 2 runs, 10 loops each)
+Now, the result using numpy.sum(): 50001084.07158988 
+ 
+Time taken by reduction operation using numpy.ndarray.sum(): 64.1 ms ± 2.6 μs per loop (mean ± std. dev. of 2 runs, 10 loops each)
+And the mean time per loop: 0.06411530481418595
+Now, the result using numpy.ndarray.sum(): 50001084.07158988
+Time taken by Numba @njit (secuencial): 115 ms ± 1.32 μs per loop (mean ± std. dev. of 2 runs, 10 loops each)
+Result using Numba @njit: 50001084.0715562
+Time taken by multiprocessing.Pool (1 cores): 1.82 s ± 987 μs per loop (mean ± std. dev. of 2 runs, 1 loop each)
+Result using multiprocessing.Pool (1 cores): 50001084.0715562
+Numba threads activos: 1
+Time taken by Numba parallel (1 cores): 115 ms ± 59.6 μs per loop (mean ± std. dev. of 2 runs, 10 loops each)
+Result using Numba parallel (1 cores): 50001084.0715562
+
+==========================================================
+       VALUE = 10^8 | CORES = 2
+==========================================================
+=== Ejecutando reducción de floats | value = 100,000,000 | núcleos = 2 ===
+
+Time taken by reduction operation using a function: 17.4 s ± 97.1 ms per loop (mean ± std. dev. of 2 runs, 1 loop each)
+And the result of the sum of numbers in the range [0, value) is: 49997579.012476295
+
+Time taken by reduction operation using numpy.sum(): 64.1 ms ± 924 ns per loop (mean ± std. dev. of 2 runs, 10 loops each)
+Now, the result using numpy.sum(): 49997579.01247754 
+ 
+Time taken by reduction operation using numpy.ndarray.sum(): 64.1 ms ± 13.6 μs per loop (mean ± std. dev. of 2 runs, 10 loops each)
+And the mean time per loop: 0.06409690834116191
+Now, the result using numpy.ndarray.sum(): 49997579.01247754
+Time taken by Numba @njit (secuencial): 115 ms ± 14.8 μs per loop (mean ± std. dev. of 2 runs, 10 loops each)
+Result using Numba @njit: 49997579.012476295
+Time taken by multiprocessing.Pool (2 cores): 1.49 s ± 602 μs per loop (mean ± std. dev. of 2 runs, 1 loop each)
+Result using multiprocessing.Pool (2 cores): 49997579.01247735
+Numba threads activos: 2
+Time taken by Numba parallel (2 cores): 61 ms ± 78.2 μs per loop (mean ± std. dev. of 2 runs, 10 loops each)
+Result using Numba parallel (2 cores): 49997579.01247735
+
+==========================================================
+       VALUE = 10^8 | CORES = 4
+==========================================================
+=== Ejecutando reducción de floats | value = 100,000,000 | núcleos = 4 ===
+
+Time taken by reduction operation using a function: 17.4 s ± 138 ms per loop (mean ± std. dev. of 2 runs, 1 loop each)
+And the result of the sum of numbers in the range [0, value) is: 50003720.324926905
+
+Time taken by reduction operation using numpy.sum(): 64.1 ms ± 1.65 μs per loop (mean ± std. dev. of 2 runs, 10 loops each)
+Now, the result using numpy.sum(): 50003720.32492818 
+ 
+Time taken by reduction operation using numpy.ndarray.sum(): 64.1 ms ± 3.75 μs per loop (mean ± std. dev. of 2 runs, 10 loops each)
+And the mean time per loop: 0.06406220864737405
+Now, the result using numpy.ndarray.sum(): 50003720.32492818
+Time taken by Numba @njit (secuencial): 115 ms ± 10.7 μs per loop (mean ± std. dev. of 2 runs, 10 loops each)
+Result using Numba @njit: 50003720.324926905
+Time taken by multiprocessing.Pool (4 cores): 1.33 s ± 1.36 ms per loop (mean ± std. dev. of 2 runs, 1 loop each)
+Result using multiprocessing.Pool (4 cores): 50003720.324928
+Numba threads activos: 4
+Time taken by Numba parallel (4 cores): 30.1 ms ± 543 μs per loop (mean ± std. dev. of 2 runs, 10 loops each)
+Result using Numba parallel (4 cores): 50003720.32492801
+
+==========================================================
+       VALUE = 10^8 | CORES = 8
+==========================================================
+=== Ejecutando reducción de floats | value = 100,000,000 | núcleos = 8 ===
+
+Time taken by reduction operation using a function: 17.6 s ± 121 ms per loop (mean ± std. dev. of 2 runs, 1 loop each)
+And the result of the sum of numbers in the range [0, value) is: 49999885.534639925
+
+Time taken by reduction operation using numpy.sum(): 64.1 ms ± 3.91 μs per loop (mean ± std. dev. of 2 runs, 10 loops each)
+Now, the result using numpy.sum(): 49999885.53465374 
+ 
+Time taken by reduction operation using numpy.ndarray.sum(): 64.1 ms ± 5.03 μs per loop (mean ± std. dev. of 2 runs, 10 loops each)
+And the mean time per loop: 0.06407142340904101
+Now, the result using numpy.ndarray.sum(): 49999885.53465374
+Time taken by Numba @njit (secuencial): 115 ms ± 11.8 μs per loop (mean ± std. dev. of 2 runs, 10 loops each)
+Result using Numba @njit: 49999885.534639925
+Time taken by multiprocessing.Pool (8 cores): 1.29 s ± 1.05 ms per loop (mean ± std. dev. of 2 runs, 1 loop each)
+Result using multiprocessing.Pool (8 cores): 49999885.53465599
+Numba threads activos: 8
+Time taken by Numba parallel (8 cores): 26.1 ms ± 1.39 ms per loop (mean ± std. dev. of 2 runs, 10 loops each)
+Result using Numba parallel (8 cores): 49999885.53465599
+
