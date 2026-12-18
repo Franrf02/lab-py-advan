@@ -1,0 +1,66 @@
+Intel(R) Parallel Studio XE 2020 Update 2 for Linux*
+Copyright 2009-2020 Intel Corporation.
+==========================================================
+       GC CONTENT (40,000 x 5,000) | CORES = 1
+==========================================================
+=== GC Content | N = 40,000 secuencias | LENGTH = 5,000 | núcleos = 1 ===
+40000 sequences of length 5000
+(40000, 5000)
+(40000,)
+Sequential encode and GC content     1.201 s
+encoded array: (40000, 5000) uint8 | mean GC: 0.5
+Multiprocessing (1 cores)            2.269 s
+Multiprocessing verification OK | mean GC: 0.5
+Numba threads activos: 1
+Numba parallel total (1 cores)       0.387 s
+Numba parallel kernel (1 cores)      0.246 s
+Numba verification OK | mean GC: 0.5
+
+==========================================================
+       GC CONTENT (40,000 x 5,000) | CORES = 2
+==========================================================
+=== GC Content | N = 40,000 secuencias | LENGTH = 5,000 | núcleos = 2 ===
+40000 sequences of length 5000
+(40000, 5000)
+(40000,)
+Sequential encode and GC content     1.317 s
+encoded array: (40000, 5000) uint8 | mean GC: 0.5
+Multiprocessing (2 cores)            1.432 s
+Multiprocessing verification OK | mean GC: 0.5
+Numba threads activos: 2
+Numba parallel total (2 cores)       0.309 s
+Numba parallel kernel (2 cores)      0.124 s
+Numba verification OK | mean GC: 0.5
+
+==========================================================
+       GC CONTENT (40,000 x 5,000) | CORES = 4
+==========================================================
+=== GC Content | N = 40,000 secuencias | LENGTH = 5,000 | núcleos = 4 ===
+40000 sequences of length 5000
+(40000, 5000)
+(40000,)
+Sequential encode and GC content     1.224 s
+encoded array: (40000, 5000) uint8 | mean GC: 0.5
+Multiprocessing (4 cores)            0.926 s
+Multiprocessing verification OK | mean GC: 0.5
+Numba threads activos: 4
+Numba parallel total (4 cores)       0.213 s
+Numba parallel kernel (4 cores)      0.062 s
+Numba verification OK | mean GC: 0.5
+
+==========================================================
+       GC CONTENT (40,000 x 5,000) | CORES = 8
+==========================================================
+=== GC Content | N = 40,000 secuencias | LENGTH = 5,000 | núcleos = 8 ===
+40000 sequences of length 5000
+(40000, 5000)
+(40000,)
+Sequential encode and GC content     1.248 s
+encoded array: (40000, 5000) uint8 | mean GC: 0.5
+Multiprocessing (8 cores)            0.720 s
+Multiprocessing verification OK | mean GC: 0.5
+Numba threads activos: 8
+Numba parallel total (8 cores)       0.182 s
+Numba parallel kernel (8 cores)      0.032 s
+Numba verification OK | mean GC: 0.5
+
